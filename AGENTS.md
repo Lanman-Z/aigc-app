@@ -4,3 +4,4 @@
 - The Python FastAPI placeholder lives in `backend/`.
 - Run `npm run lint` and `npm run build` before submitting frontend changes.
 - Add shared frontend helpers under `lib/` only when they are actually needed.
+- test
