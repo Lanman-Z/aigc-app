@@ -1,5 +1,6 @@
-<!-- BEGIN:nextjs-agent-rules -->
-# This is NOT the Next.js you know
+# Project Notes
 
-This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` before writing any code. Heed deprecation notices.
-<!-- END:nextjs-agent-rules -->
+- Frontend code lives in `app/` and uses the Next.js App Router.
+- The Python FastAPI placeholder lives in `backend/`.
+- Run `npm run lint` and `npm run build` before submitting frontend changes.
+- Add shared frontend helpers under `lib/` only when they are actually needed.
